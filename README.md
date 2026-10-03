@@ -2,13 +2,15 @@
 
 > **Read-only archive of released versions of rodrom/chexem.** Not for installation: use [Packagist](https://packagist.org/packages/rodrom/chexem) or the [upstream repository](https://github.com/rodrom/chexem).
 
-**0** versions archived · Latest: [`v0.1.2`](https://github.com/flarchive/rodrom-chexem/tree/archive/v0.1.2) · License: `MIT` · Flarum: `^1.8`
+**3** versions archived · Latest: [`v0.1.2`](https://github.com/flarchive/rodrom-chexem/tree/archive/v0.1.2) · License: `MIT` · Flarum: `^1.8`
 
 ## Archived Versions
 
 | Version | Released | Flarum | Source |
 |---|---|---|---|
-| — | — | — | — |
+| `v0.1.0` | 2026-06-11 | `^1.8` | [Browse](https://github.com/flarchive/rodrom-chexem/tree/archive/v0.1.0) |
+| `v0.1.1` | 2026-06-11 | `^1.8` | [Browse](https://github.com/flarchive/rodrom-chexem/tree/archive/v0.1.1) |
+| `v0.1.2` | 2026-06-12 | `^1.8` | [Browse](https://github.com/flarchive/rodrom-chexem/tree/archive/v0.1.2) |
 
 Catalog entry: [packages/rodrom-chexem.json](https://github.com/flarchive/archive-index/blob/main/packages/rodrom-chexem.json)
 
